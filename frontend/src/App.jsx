@@ -3,6 +3,7 @@ import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Lenis from 'lenis';
 import ClickSpark from './ClickSpark';
+import heroBg from './assets/hero-bg.jpg';
 import {
   ShieldAlert,
   Activity,
@@ -148,7 +149,7 @@ const Hero = ({ onOpenConsultation }) => {
       <div
         className="absolute inset-0 bg-cover bg-center scale-105 filter grayscale-[35%] brightness-75 contrast-110 opacity-70 transition-transform duration-1000"
         style={{
-          backgroundImage: `url('/hero-bg.jpg')`,
+          backgroundImage: `url(${heroBg})`,
         }}
       />
       {/* Greyish Tint & Dark Contrast Gradients */}
